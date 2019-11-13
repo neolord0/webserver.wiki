@@ -33,7 +33,7 @@
 
 ### 3. 모듈 설명
     1. 구성도
-    ![](https://user-images.githubusercontent.com/24711108/68758991-39800e80-0652-11ea-8356-6a64448f305f.png)
+![](https://user-images.githubusercontent.com/24711108/68758991-39800e80-0652-11ea-8356-6a64448f305f.png)
 
 
     2. 설명
@@ -58,4 +58,4 @@
             5. Reply : 처리과정에서 만들어진 요청 객체다.
 
     3. 흐름도
-    ![](https://user-images.githubusercontent.com/24711108/68759193-94196a80-0652-11ea-96cc-9e6f775bb372.png)
+![](https://user-images.githubusercontent.com/24711108/68759193-94196a80-0652-11ea-96cc-9e6f775bb372.png)
