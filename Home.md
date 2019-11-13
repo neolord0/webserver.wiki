@@ -1,13 +1,13 @@
 ##  이 프로젝트는 Http/1.1 - RFC-2616에서 정의한 서버를 구현한 프로젝트다.
 1. 주요 기능
-1) HTTP 서버
-    A. 가상 호스트 : 여러 개의 호스트를 가상으로 생성할 수 있음
-    B. 지속 연결(Persistent Connection) : Connection, Keep-Alive 헤더 관련
-    C. SSL 지원 : 인증서 설정h
-    D. 서버 사이드 내용 협상(Server Side Content Negotiation) : Accept-* 헤더 관련
-    E. 특정 디렉토리에서 서비스 되지 말아야 하는 파일 선별
-    F. 가상 디렉토리
-    G. 리소스 별 기능 
+    1. HTTP 서버
+        1. 가상 호스트 : 여러 개의 호스트를 가상으로 생성할 수 있음
+        2. 지속 연결(Persistent Connection) : Connection, Keep-Alive 헤더 관련
+        3. SSL 지원 : jks 인증서 설정 등
+        4. 서버 사이드 내용 협상(Server Side Content Negotiation) : Accept-* 헤더 관련
+        5. 특정 디렉토리에서 서비스 되지 말아야 하는 파일 선별
+        6. 가상 디렉토리
+        7. 리소스 별 기능 
         i. Basic 타입에 인증(Authorization) : Authorization, WWW-Authenticate 헤더 관련
         ii. 허락된 요청 메소드 체크
         iii. Charset 인코딩
