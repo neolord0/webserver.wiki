@@ -33,7 +33,7 @@
 
 ### 3. 모듈 설명
     1. 구성도
-
+![](https://user-images.githubusercontent.com/24711108/68758991-39800e80-0652-11ea-8356-6a64448f305f.png")
 
     2. 설명
         1. Server : 웹 서버 자체를 가리키는 모듈로, HTTP 요청을 처리하는 Processer 부분과 각 가상 호스트를 담당하는 Host 클래스를 가진다.  
