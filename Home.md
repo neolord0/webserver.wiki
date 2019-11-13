@@ -1,5 +1,5 @@
 ##  이 프로젝트는 Http/1.1 - RFC-2616에서 정의한 서버를 구현한 프로젝트다.
-1. 주요 기능
+### 1. 주요 기능
     1. HTTP 서버
         1. 가상 호스트 : 여러 개의 호스트를 가상으로 생성할 수 있음
         2. 지속 연결(Persistent Connection) : Connection, Keep-Alive 헤더 관련
@@ -18,7 +18,7 @@
          1. AJP 프로토콜 : Tomcat과 연동
          2. HTTP 프록시 : 다른 웹 서버와 연동
 
-2. Http/1.1 - RFC-2616에서 명기된 기능 중에 구현되지 않은 부분은 다음과 같다.
+### 2. Http/1.1 - RFC-2616에서 명기된 기능 중에 구현되지 않은 부분은 다음과 같다.
     1. 전송 코딩(Transfer Coding) : Chunked 만을 구현함.
     2. 내용 코딩(Content-Coding) : Gzip, Deflate 만을 구현함
     3. 요청(Request)
