@@ -8,27 +8,24 @@
         5. 특정 디렉토리에서 서비스 되지 말아야 하는 파일 선별
         6. 가상 디렉토리
         7. 리소스 별 기능 
-        i. Basic 타입에 인증(Authorization) : Authorization, WWW-Authenticate 헤더 관련
-        ii. 허락된 요청 메소드 체크
-        iii. Charset 인코딩
-        iv. Content 인코딩 : gzip, deflate 압축 
-        v. Expect 체크 :  Expect : 100-Continue 헤더 관련
-        vi. URL-Redirection
-* 2) 연동 
-* * A. AJP 프로토콜 : Tomcat과 연동
-* * B. HTTP 프록시 : 다른 웹 서버와 연동
-ii.	Http/1.1 - RFC-2616에서 명기된 기능 중에 구현되지 않은 부분은 다음과 같다.
-1.	전송 코딩(Transfer Coding) 
-A.	Chunked 만을 구현함.
-2.	내용 코딩(Content-Coding)
-A.	Gzip, Deflate 만을 구현함
-3.	요청(Request)
-A.	Multi-Part 요청의 본문은 파싱(Parsing) 하지 않음.
-B.	GET, HEAD Method에 대한 기능만을 구현함.
-4.	인증(Authorization)
-A.	원본 서버에 대한 인증만 구현하고, 프록시 서버에 대한 부분은 구현하지 않음.
-B.	Basic 타입에 인증 만을 구현함
-5.	내용 협상(Content-Negotiation)
-A.	Server Side Negotiation 기능 구현함.
-6.	캐시(Cache)
-A.	캐시 검증 부분에서 조건부(Conditional) GET Method를 처리하는 부분이 이외에 부분은 구현하지 않음
+            1. Basic 타입에 인증(Authorization) : Authorization, WWW-Authenticate 헤더 관련
+            2. 허락된 요청 메소드 체크
+            3. Charset 인코딩
+            4. Content 인코딩 : gzip, deflate 압축 
+            5. Expect 체크 :  Expect : 100-Continue 헤더 관련
+            6. URL-Redirection
+    2. 연동 
+         1. AJP 프로토콜 : Tomcat과 연동
+         2. HTTP 프록시 : 다른 웹 서버와 연동
+
+2. Http/1.1 - RFC-2616에서 명기된 기능 중에 구현되지 않은 부분은 다음과 같다.
+    1. 전송 코딩(Transfer Coding) : Chunked 만을 구현함.
+    2. 내용 코딩(Content-Coding) : Gzip, Deflate 만을 구현함
+    3. 요청(Request)
+        1. Multi-Part 요청의 본문은 파싱(Parsing) 하지 않음.
+        2. GET, HEAD Method에 대한 기능만을 구현함.
+    4. 인증(Authorization)
+        1. 원본 서버에 대한 인증만 구현하고, 프록시 서버에 대한 부분은 구현하지 않음.
+        2. Basic 타입에 인증 만을 구현함
+    5. 내용 협상(Content-Negotiation) : Server Side Negotiation 기능 구현함.
+    6. 캐시(Cache) : 캐시 검증 부분에서 조건부(Conditional) GET Method를 처리하는 부분이 이외에 부분은 구현하지 않음
