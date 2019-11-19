@@ -32,4 +32,4 @@
 
 * [프로그램에 대한 설명](https://github.com/neolord0/webserver/wiki/%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EC%84%A4%EB%AA%85)
 
-* [설정 파일에 대한 설명](https://github.com/neolord0/webserver/wiki/%EC%84%A4%EC%A0%95-%ED%8C%8C%EC%9D%BC---%EB%A9%94%EC%9D%B8-%EB%B6%80%EB%B6%84)
+* [설정 파일에 대한 설명](https://github.com/neolord0/webserver/wiki/%EC%84%A4%EC%A0%95-%ED%8C%8C%EC%9D%BC-%5B%EB%A9%94%EC%9D%B8-%EB%B6%80%EB%B6%84%5D)
